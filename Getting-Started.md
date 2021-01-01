@@ -5,6 +5,10 @@ In order to use this program, you need a few things:
 
 Personally, I am tuning an LS swapped 91 Caprice, and as such, this program displays an inherent bias for LS-platform vehicles. However, it should be very easy to modify for your use case, and you may not even have to change anything. My workflow is as follows - PCM Hammer to read my PCM, and an Innovate LM2 to log the parameters I need. I would highly suggest the LM2 to simplify logging, as it uses the OBDII port of the vehicle to log the necessary parameters alongside AFR. Otherwise, you would have to somehow merge two logs together, which would be both a pain and inaccurate.
 
+You need to make sure that your vehicle is not influenced by any other factors, like the MAF or entering closed loop. An excellent guide for how to do this can be found here: https://www.hptuners.com/help/vcm_editor_tuning_how_to_user_sd.htm
+
+Of course, this is written for an HPTuners setup, but regardless of platform, any tuning software should be able to handle editing the tables mentioned here. I had no problem doing it with TunerPro.
+
 Once you have your logs, they need to be in the following format, with no header or title for a field. 
 
 **RPM MAP AFR**
