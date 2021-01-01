@@ -1,14 +1,17 @@
 In order to use this program, you need a few things:
-Computer
-Vehicle that you are able to tune (along with a few settings in that tune, more on that later)
-Wideband O2 gauge and some way of logging MAP, RPM, and TPS (if necessary). Ideally, you would log these using the same device. 
+**Computer**
+**Vehicle that you are able to tune (along with a few settings in that tune, more on that later)**
+**Wideband O2 gauge and some way of logging MAP, RPM, and TPS (if necessary). Ideally, you would log these using the same device. **
 
 Personally, I am tuning an LS swapped 91 Caprice, and as such, this program displays an inherent bias for LS-platform vehicles. However, it should be very easy to modify for your use case, and you may not even have to change anything. My workflow is as follows - PCM Hammer to read my PCM, and an Innovate LM2 to log the parameters I need. I would highly suggest the LM2 to simplify logging, as it uses the OBDII port of the vehicle to log the necessary parameters alongside AFR. Otherwise, you would have to somehow merge two logs together, which would be both a pain and inaccurate.
 
 Once you have your logs, they need to be in the following format, with no header or title for a field. 
 
-RPM MAP AFR
+**RPM MAP AFR**
+
 or (if PE mode enabled)
-RPM MAP AFR TPS
+
+
+**RPM MAP AFR TPS**
 
 The values may be separated by any non-numerical value, so a space, tab, or comma would be fine. Two example logs are provided, "petest.csv" and "test.csv". You can probably guess the difference between the two logs, with one being for PE mode and the other for normal tuning. 
