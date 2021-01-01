@@ -22,8 +22,11 @@ The values may be separated by any non-numerical value, so a space, tab, or comm
 
 Once you have a log file, place it in the same place as VE.exe. Open VE.exe, and follow the prompts, which are for the most part fairly self explanatory. Your tuned VE table will be output to a file, VE_Tuned.txt, that should be able to be pasted directly into your tuning software. 
 
-If this doesn't work (probably because you're using TunerPro, which is iffy when copy pasting large amounts of data), instead paste into an Excel spreadsheet or Google sheet, which seems to apply some magic rendering able to be copied once again and pasted into your tuning software.
+If this doesn't work (probably because you're using TunerPro, which is iffy when copy pasting large amounts of data), instead paste into an Excel spreadsheet or Google sheet, which seems to apply some magic rendering able to be copied once again and pasted into your tuning software. This process is illustrated below.
 
 ![](https://github.com/hkaase/SpeedDensityTuner/blob/main/Documentation/step1.PNG)
+The contents of the VE_corrected.txt are copied to the clipboard.
 ![](https://github.com/hkaase/SpeedDensityTuner/blob/main/Documentation/step2.PNG)
+The contents are pasted into an Excel spreadsheet. These cells are then copied to the clipboard.
 ![](https://github.com/hkaase/SpeedDensityTuner/blob/main/Documentation/step3.PNG)
+The contents are pasted back, and it magically works.
