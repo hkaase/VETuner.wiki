@@ -20,3 +20,6 @@ Once you have a log file, place it in the same place as VE.exe. Open VE.exe, and
 
 If this doesn't work (probably because you're using TunerPro, which is iffy when copy pasting large amounts of data), instead paste into an Excel spreadsheet or Google sheet, which seems to apply some magic rendering able to be copied once again and pasted into your tuning software.
 
+![](https://github.com/hkaase/SpeedDensityTuner/blob/main/Documentation/step1.PNG)
+![](https://github.com/hkaase/SpeedDensityTuner/blob/main/Documentation/step2.PNG)
+![](https://github.com/hkaase/SpeedDensityTuner/blob/main/Documentation/step3.PNG)
