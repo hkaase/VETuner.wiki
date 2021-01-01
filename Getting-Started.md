@@ -15,3 +15,8 @@ or (if PE mode enabled)
 **RPM MAP AFR TPS**
 
 The values may be separated by any non-numerical value, so a space, tab, or comma would be fine. Two example logs are provided, "petest.csv" and "test.csv". You can probably guess the difference between the two logs, with one being for PE mode and the other for normal tuning. 
+
+Once you have a log file, place it in the same place as VE.exe. Open VE.exe, and follow the prompts, which are for the most part fairly self explanatory. Your tuned VE table will be output to a file, VE_Tuned.txt, that should be able to be pasted directly into your tuning software. 
+
+If this doesn't work (probably because you're using TunerPro, which is iffy when copy pasting large amounts of data), instead paste into an Excel spreadsheet or Google sheet, which seems to apply some magic rendering able to be copied once again and pasted into your tuning software.
+
